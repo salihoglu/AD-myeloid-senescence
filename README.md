@@ -31,6 +31,3 @@ The explicit atlas age models compare source/sex adjustment, the same exact-age 
 
 Dependency pins, publisher source versions, model schema identifiers and historical intermediate/output keys are retained to preserve compatibility and provenance. The dependency specification is not a fully resolved cross-platform lock. The original public assets must remain accessible. Runtime manifests record the actual environment. The workflow does not automatically reproduce the manually curated manuscript and supplementary figure layout.
 
-Verify the unchanged source archive with `sha256sum -c SHA256SUMS` (macOS: `shasum -a 256 -c SHA256SUMS`). Build a source-only archive with `python scripts/package_clean.py`.
-
-Code licence: see `LICENSE`. Third-party data remain subject to their original terms.
